@@ -1,0 +1,357 @@
+[
+  {
+    "name": "iPhone-SE-light : micro dans la zone du pouce",
+    "ok": true,
+    "detail": "centre à 80 % de la hauteur"
+  },
+  {
+    "name": "iPhone-SE-light : bouton micro ≥ 100 px",
+    "ok": true,
+    "detail": "112 px"
+  },
+  {
+    "name": "iPhone-SE-light : état enregistrement",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-SE-light : message généré",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-SE-light : aucun défilement horizontal",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-SE-light : actions en bas d'écran",
+    "ok": true,
+    "detail": "barre à 85 %"
+  },
+  {
+    "name": "iPhone-SE-light : message en grands caractères",
+    "ok": true,
+    "detail": "21 px"
+  },
+  {
+    "name": "iPhone-SE-light : aucune erreur JS",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-SE-dark : micro dans la zone du pouce",
+    "ok": true,
+    "detail": "centre à 80 % de la hauteur"
+  },
+  {
+    "name": "iPhone-SE-dark : bouton micro ≥ 100 px",
+    "ok": true,
+    "detail": "112 px"
+  },
+  {
+    "name": "iPhone-SE-dark : état enregistrement",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-SE-dark : message généré",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-SE-dark : aucun défilement horizontal",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-SE-dark : actions en bas d'écran",
+    "ok": true,
+    "detail": "barre à 85 %"
+  },
+  {
+    "name": "iPhone-SE-dark : message en grands caractères",
+    "ok": true,
+    "detail": "21 px"
+  },
+  {
+    "name": "iPhone-SE-dark : aucune erreur JS",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-13-light : micro dans la zone du pouce",
+    "ok": true,
+    "detail": "centre à 77 % de la hauteur"
+  },
+  {
+    "name": "iPhone-13-light : bouton micro ≥ 100 px",
+    "ok": true,
+    "detail": "136 px"
+  },
+  {
+    "name": "iPhone-13-light : état enregistrement",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-13-light : message généré",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-13-light : aucun défilement horizontal",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-13-light : actions en bas d'écran",
+    "ok": true,
+    "detail": "barre à 87 %"
+  },
+  {
+    "name": "iPhone-13-light : message en grands caractères",
+    "ok": true,
+    "detail": "23.79 px"
+  },
+  {
+    "name": "iPhone-13-light : aucune erreur JS",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-13-dark : micro dans la zone du pouce",
+    "ok": true,
+    "detail": "centre à 77 % de la hauteur"
+  },
+  {
+    "name": "iPhone-13-dark : bouton micro ≥ 100 px",
+    "ok": true,
+    "detail": "136 px"
+  },
+  {
+    "name": "iPhone-13-dark : état enregistrement",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-13-dark : message généré",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-13-dark : aucun défilement horizontal",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-13-dark : actions en bas d'écran",
+    "ok": true,
+    "detail": "barre à 87 %"
+  },
+  {
+    "name": "iPhone-13-dark : message en grands caractères",
+    "ok": true,
+    "detail": "23.79 px"
+  },
+  {
+    "name": "iPhone-13-dark : aucune erreur JS",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-14-Pro-Max-light : micro dans la zone du pouce",
+    "ok": true,
+    "detail": "centre à 79 % de la hauteur"
+  },
+  {
+    "name": "iPhone-14-Pro-Max-light : bouton micro ≥ 100 px",
+    "ok": true,
+    "detail": "136 px"
+  },
+  {
+    "name": "iPhone-14-Pro-Max-light : état enregistrement",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-14-Pro-Max-light : message généré",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-14-Pro-Max-light : aucun défilement horizontal",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-14-Pro-Max-light : actions en bas d'écran",
+    "ok": true,
+    "detail": "barre à 89 %"
+  },
+  {
+    "name": "iPhone-14-Pro-Max-light : message en grands caractères",
+    "ok": true,
+    "detail": "26.23 px"
+  },
+  {
+    "name": "iPhone-14-Pro-Max-light : aucune erreur JS",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-14-Pro-Max-dark : micro dans la zone du pouce",
+    "ok": true,
+    "detail": "centre à 79 % de la hauteur"
+  },
+  {
+    "name": "iPhone-14-Pro-Max-dark : bouton micro ≥ 100 px",
+    "ok": true,
+    "detail": "136 px"
+  },
+  {
+    "name": "iPhone-14-Pro-Max-dark : état enregistrement",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-14-Pro-Max-dark : message généré",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-14-Pro-Max-dark : aucun défilement horizontal",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "iPhone-14-Pro-Max-dark : actions en bas d'écran",
+    "ok": true,
+    "detail": "barre à 89 %"
+  },
+  {
+    "name": "iPhone-14-Pro-Max-dark : message en grands caractères",
+    "ok": true,
+    "detail": "26.23 px"
+  },
+  {
+    "name": "iPhone-14-Pro-Max-dark : aucune erreur JS",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Saisie clavier : questions affichées pour les infos manquantes",
+    "ok": true,
+    "detail": "2 questions"
+  },
+  {
+    "name": "Réponse rapide « ~40 » : âge approximatif ajouté sans recommencer",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Réponse rapide UV : message mis à jour",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Copier : prises de parole copiées",
+    "ok": true,
+    "detail": "VECTRA Seine de Volante Alpha, parlez !\n\nVECTRA Seine de Vol…"
+  },
+  {
+    "name": "Changement manuel de type",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Corriger : message régénéré depuis la dictée corrigée",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Transcription originale repliable",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Recommencer : retour à l'accueil et données effacées",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Paramètres : indicatif mis à jour dans l'en-tête",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Paramètres : mémorisés localement",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Détresse vitale : pas de message URGENT automatique",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Passage en URGENT après confirmation",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Hors connexion : bandeau affiché",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Hors connexion : moteur fonctionnel (traitement local)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Parcours : aucune erreur JS",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Maintenir pour parler : « Relâcher pour terminer » puis message",
+    "ok": true,
+    "detail": "Relâcher pour terminer"
+  },
+  {
+    "name": "Annuler l'enregistrement : retour à l'accueil",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Micro refusé : explication + repli clavier",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Dictée qui ne démarre pas : détectée en 4 s, pas de faux succès",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Dictée sans réseau : message clair et repli clavier",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Enregistrement sans parole : « Aucune transcription reçue »",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Interruption (appel, verrouillage) : enregistrement arrêté et signalé",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Navigateur sans dictée : repli explicite",
+    "ok": true,
+    "detail": ""
+  }
+]
